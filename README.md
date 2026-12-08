@@ -36,7 +36,7 @@
  
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=your-username&theme=tokyonight&hide_border=true"
+    src="[https://streak-stats.demolab.com?user=your-username&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=farsstik&theme=tokyonight&hide_border=true)"
     alt="GitHub streak"
     height="165"
   />
