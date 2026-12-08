@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/GitHub-your--username-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
   <a href="mailto:farsstik1@gmail.com">
-    <img src="https://img.shields.io/badge/Emailfarsstik1@gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email" />
+    <img src="https://img.shields.io/badge/Email: farsstik1@gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email" />
   </a>
 </p>
  
